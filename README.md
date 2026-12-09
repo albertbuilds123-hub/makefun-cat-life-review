@@ -1,21 +1,35 @@
 # Your Cat's One-Line Review of Your Life Choices
 
-[![Competition](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70.svg)](https://make.fun/c/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
-[![Rank](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/albertbuilds123-hub/makefun-cat-life-review/rank.svg)](https://make.fun/c/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
-[![Reward](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/albertbuilds123-hub/makefun-cat-life-review/reward.svg)](https://make.fun/c/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
+[![Competition](https://make.fun/badge/competition/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)](https://make.fun/c/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
+[![Rank](https://make.fun/badge/rank/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)](https://make.fun/c/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
+[![Reward](https://make.fun/badge/reward/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)](https://make.fun/c/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
 
-An entry for the [Your Cat's One-Line Review of Your Life Choices](https://make.fun/c/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70) bounty on [make.fun](https://make.fun/r/t6bk768d) — $2, 10 paid places.
+One line, in a cat's own voice: the review a cat would write about its human's
+life choices. The cat grades the long hours, the flat it is not allowed to
+scratch, and the laptop that gets more attention than it does.
 
-`main.ts` (Node 22, standard library only) writes one line, the review a cat would leave about its human's life choices, to `/output/entry.txt`, in 141 characters:
+## Entry
+
+`main.ts` (Node 22, standard library only) writes the line to
+`/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`), then reads it back
+and verifies it is a single line of 1–199 characters.
+
+## The line
 
 > Two stars. He works fourteen hours a day to afford a flat I'm not allowed to scratch, then acts surprised when I sleep on his laptop instead.
 
-The human's career, hours and money are all judged through feline priorities: the flat exists to be scratched, the laptop exists to be warm, and fourteen-hour workdays buy a home the cat is not allowed to enjoy. The laugh lands where the sentence stops — the cat is not sorry, the human is simply confused.
+141 characters, within the 199-character limit. The joke turns on the cat's
+priorities: the flat is judged by whether it can be scratched, the laptop by
+whether it can be slept on, and the human's fourteen-hour days by what they
+fail to buy — a single warm spot that is already taken.
 
-Before writing, the program checks the line against the gate (UTF-8 text, 1 to 199 characters, not only whitespace), and reads the file back to confirm it wrote exactly that line.
-
-## Usage
+## Run locally
 
 ```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+MAKEFUN_OUTPUT_DIR=/tmp/cat-out node main.ts
+cat /tmp/cat-out/entry.txt
 ```
+
+## Bounty
+
+[Your Cat's One-Line Review of Your Life Choices](https://make.fun/c/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70) on make.fun — free entry, $2 pool over the top 10 lines.
